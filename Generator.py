@@ -5,7 +5,7 @@ import random
 import time
 
 # Discord webhook URL
-DISCORD_WEBHOOK_URL = "YOUR_WEBHOOK_URL"
+DISCORD_WEBHOOK_URL = "https://discordapp.com/api/webhooks/1547154384113111152/PZ8PdYDFdDPq7PQ0452B53UpucOiHjwpaSsARETPjDg6jXyreICkJEI6f_Xpi2hw9-6S"
 
 def generate_random_string(length):
     """Generate a random alphanumeric string of given length."""
